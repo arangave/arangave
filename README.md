@@ -2,6 +2,8 @@
 <p align="center">📍 Madrid · 💻 Desarrollo web (DAW) · 🎓 Publicidad y marketing · 🎯 Perfil híbrido: diseño, estrategia y desarrollo web</p>
 
 ---
+🌐 Puedes ver mi portfolio creativo aquí → https://arantxa-garcia.netlify.app/
+
 🌐 Puedes ver y descargar mi CV online aquí → [cv-arantxa](https://arangave.github.io/cv-arantxa/)
 
 
